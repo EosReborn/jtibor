@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galéria – Jurasek Tibor Személyi Edző</title>
+  <meta name="description" content="Edzések, eredmények és pillanatok Jurasek Tibor személyi edző munkájából. Galéria képek.">
+  <meta property="og:title" content="Galéria – Jurasek Tibor">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="scroll-progress"></div>
+
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">JURASEK TIBOR</a>
+  <ul class="nav-links">
+    <li><a href="index.html">KEZDŐLAP</a></li>
+    <li><a href="rolam.html">RÓLAM</a></li>
+    <li><a href="szolgaltatasok.html">SZOLGÁLTATÁSOK</a></li>
+    <li><a href="sikertortenetek.html">EREDMÉNYEK</a></li>
+    <li><a href="galeria.html" class="active">GALÉRIA</a></li>
+    <li><a href="blog.html">BLOG</a></li>
+    <li><a href="kapcsolat.html">KAPCSOLAT</a></li>
+  </ul>
+  <a href="kapcsolat.html" class="nav-cta">FOGLALJ IDŐPONTOT</a>
+  <button class="hamburger" aria-label="Menü"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html">KEZDŐLAP</a>
+  <a href="rolam.html">RÓLAM</a>
+  <a href="szolgaltatasok.html">SZOLGÁLTATÁSOK</a>
+  <a href="sikertortenetek.html">EREDMÉNYEK</a>
+  <a href="galeria.html" class="active">GALÉRIA</a>
+  <a href="blog.html">BLOG</a>
+  <a href="kapcsolat.html">KAPCSOLAT</a>
+  <a href="kapcsolat.html" class="nav-cta">FOGLALJ IDŐPONTOT</a>
+</div>
+
+<!-- PAGE HERO -->
+<section style="padding:160px var(--gutter) 80px; background:var(--surface-container-lowest);">
+  <div class="container">
+    <div data-aos>
+      <span class="section-label">KÉPEK</span>
+      <h1 class="display-lg">GALÉRIA</h1>
+      <p class="body-lg" style="color:var(--on-surface-variant);max-width:600px;margin-top:20px">Edzések, pillanatok, eredmények. Kattints bármely képre a nagyobb nézethez!</p>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER TABS -->
+<section style="padding:40px var(--gutter) 0; background:var(--surface);">
+  <div class="container">
+    <div style="display:flex;gap:12px;flex-wrap:wrap" data-aos>
+      <button class="gallery-filter active" data-filter="all" onclick="filterGallery('all',this)">ÖSSZES</button>
+      <button class="gallery-filter" data-filter="edzesek" onclick="filterGallery('edzesek',this)">EDZÉSEK</button>
+      <button class="gallery-filter" data-filter="eredmenyek" onclick="filterGallery('eredmenyek',this)">EREDMÉNYEK</button>
+      <button class="gallery-filter" data-filter="tapla" onclick="filterGallery('tapla',this)">TÁPLÁLKOZÁS</button>
+    </div>
+  </div>
+</section>
+
+<style>
+.gallery-filter {
+  padding:10px 20px;
+  font-family:'Hanken Grotesk',sans-serif;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  border:1px solid rgba(195,244,0,0.2);
+  color:var(--on-surface-variant);
+  background:transparent;
+  cursor:pointer;
+  transition:all 0.2s;
+}
+.gallery-filter:hover,.gallery-filter.active {
+  background:var(--primary-fixed);
+  color:var(--on-primary-fixed);
+  border-color:var(--primary-fixed);
+}
+.gallery-item { transition: opacity 0.3s, transform 0.3s; }
+.gallery-item.hidden { opacity:0; transform:scale(0.95); pointer-events:none; height:0; overflow:hidden; margin:0; }
+</style>
+
+<!-- MASONRY GALÉRIA -->
+<section style="padding:40px var(--gutter) var(--section-padding); background:var(--surface);">
+  <div class="container">
+    <div class="masonry-grid" id="gallery-grid">
+
+      <!-- Edzések -->
+      <div class="masonry-item gallery-item" data-category="edzesek" data-lightbox data-aos>
+        <!-- images/galeria/edzes-01.jpg -->
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=80" alt="Edzés – súlyzós edzőteremben">
+      </div>
+      <div class="masonry-item gallery-item" data-category="eredmenyek" data-lightbox data-aos data-aos-delay="50">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80" alt="Ügyfél eredmény – fizikum">
+      </div>
+      <div class="masonry-item gallery-item" data-category="edzesek" data-lightbox data-aos data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600&q=80" alt="Edzőterem pillanat">
+      </div>
+      <div class="masonry-item gallery-item" data-category="tapla" data-lightbox data-aos data-aos-delay="0">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&q=80" alt="Egészséges étrend – étkezési terv">
+      </div>
+      <div class="masonry-item gallery-item" data-category="edzesek" data-lightbox data-aos data-aos-delay="50">
+        <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=600&q=80" alt="Gym – edzőtermi felszerelés">
+      </div>
+      <div class="masonry-item gallery-item" data-category="eredmenyek" data-lightbox data-aos data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80" alt="Ügyfél edzés közben">
+      </div>
+      <div class="masonry-item gallery-item" data-category="edzesek" data-lightbox data-aos>
+        <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=600&q=80" alt="Kardió edzés">
+      </div>
+      <div class="masonry-item gallery-item" data-category="tapla" data-lightbox data-aos data-aos-delay="50">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600&q=80" alt="Egészséges reggeli – sporttáplálkozás">
+      </div>
+      <div class="masonry-item gallery-item" data-category="edzesek" data-lightbox data-aos data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1546817418-bbbde9c30d3e?w=600&q=80" alt="Guggolás edzés">
+      </div>
+      <div class="masonry-item gallery-item" data-category="eredmenyek" data-lightbox data-aos>
+        <img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba?w=600&q=80" alt="Edzési eredmény">
+      </div>
+      <div class="masonry-item gallery-item" data-category="edzesek" data-lightbox data-aos data-aos-delay="50">
+        <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?w=600&q=80" alt="Hasizom edzés">
+      </div>
+      <div class="masonry-item gallery-item" data-category="tapla" data-lightbox data-aos data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80" alt="Sporttáplálkozás – zöldségek">
+      </div>
+
+    </div>
+
+    <p style="text-align:center;color:var(--on-surface-variant);font-size:13px;margin-top:40px;opacity:0.7" data-aos>
+      📸 Saját képeid cserélhetők a <code>images/galeria/</code> mappában.
+    </p>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox" role="dialog" aria-label="Kép nagyítva">
+  <button id="lightbox-close" class="lightbox-close" aria-label="Bezárás">✕</button>
+  <img id="lightbox-img" src="" alt="Galéria kép – nagyítva">
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">JURASEK TIBOR</div>
+        <p class="footer-desc">Személyi edző Győrben.</p>
+        <div class="footer-social" style="margin-top:20px">
+          <a href="https://www.facebook.com/tibor.jurasek" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">in</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-heading">Oldalak</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Főoldal</a></li>
+          <li><a href="rolam.html">Rólam</a></li>
+          <li><a href="szolgaltatasok.html">Szolgáltatások</a></li>
+          <li><a href="sikertortenetek.html">Sikertörténetek</a></li>
+          <li><a href="galeria.html">Galéria</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Jogi</div>
+        <ul class="footer-links">
+          <li><a href="adatkezeles.html">Adatkezelés</a></li>
+          <li><a href="cookie.html">Cookie</a></li>
+          <li><a href="impresszum.html">Impresszum</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Kapcsolat</div>
+        <ul class="footer-links">
+          <li><a href="tel:+36701234567">+36 70 123 4567</a></li>
+          <li><a href="mailto:info@jurasektibor.hu">info@jurasektibor.hu</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-bottom-text">© 2026 Jurasek Tibor</span>
+    </div>
+  </div>
+</footer>
+
+<a href="kapcsolat.html" class="fab" aria-label="Kapcsolat">💬</a>
+<div id="cookie-banner">
+  <p class="cookie-text">🍪 Sütiket használunk. <a href="cookie.html">Részletek</a></p>
+  <div class="cookie-actions">
+    <button id="cookie-decline" class="btn-outline" style="padding:10px 20px;font-size:13px">ELUTASÍTOM</button>
+    <button id="cookie-accept" class="btn-primary" style="padding:10px 20px;font-size:13px">ELFOGADOM</button>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script>
+function filterGallery(cat, btn) {
+  document.querySelectorAll('.gallery-filter').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.gallery-item').forEach(item => {
+    if (cat === 'all' || item.dataset.category === cat) {
+      item.classList.remove('hidden');
+    } else {
+      item.classList.add('hidden');
+    }
+  });
+}
+</script>
+</body>
+</html>

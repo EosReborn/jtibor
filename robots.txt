@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /adatkezeles.html
+Disallow: /cookie.html
+Disallow: /impresszum.html
+
+Sitemap: https://jurasektibor.hu/sitemap.xml
